@@ -95,7 +95,7 @@ make
 
 To run it, type, in the same directory:
 ```bash
-../bin/wxwabbitemu
+bin/wxwabbitemu
 ```
 
 Note, though, that wxwabbitemu is a portable file and it can be copied to anywhere in your computer and ran from any location.
