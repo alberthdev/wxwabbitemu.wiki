@@ -89,7 +89,7 @@ Building Instructions
 In a terminal type:
 ```bash
 git clone https://github.com/alberthdev/wxwabbitemu.git
-cd wxwabbitemu/src/build
+cd wxwabbitemu/
 make
 ```
 
@@ -124,6 +124,8 @@ There are two important files in the `premake/` directory.
 **`use_wxwidgets.lua`**: This file is the second most important file for generating `Makefile`s and project files. This contains wxWidgets specific compiler settings that allows us to build with wxWidgets without too much pain! This is referenced by `premake4.lua`.
 
 There are two other files in the `premake/` directory: `premake4` and `premake4_linux_x86`. The former is a symbolic link (shortcut in Windows terms) to the latter, which is a precompiled binary of Premake 4.3 for users running x86 (32 bit) Linux.
+
+`Makefile` and `create_makefile.sh` are Linux-specific tools that performs the default, dynamic library detection configuration for creating the Makefiles. This should only be used for "default" (e.g. released to users by default) source - if you want to customize the options in Premake yourself, avoid using these files.
 
 ### Hacking
 If you are interested in adding or removing source files, you must modify the `premake4.lua` file, and then regenerate the Makefiles.
